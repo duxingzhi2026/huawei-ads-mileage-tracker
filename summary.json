@@ -1,22 +1,23 @@
 {
   "latest_daily": {
-    "date": "2026-12-01",
-    "assist_total": 18596686728,
-    "drive_total": 51494335669,
-    "daily_assist": 54895295,
-    "daily_drive": 136979249,
-    "ratio": 0.40075628535530955,
-    "grab_assist_total": 18596686728,
-    "grab_drive_total": 51494335669
+    "date": "2026-12-03",
+    "assist_total": 18639450178,
+    "drive_total": 51601148909,
+    "daily_assist": 21381725,
+    "daily_drive": 53406620,
+    "ratio": 0.4003572029085533,
+    "grab_assist_total": 18639450178,
+    "grab_drive_total": 51601148909,
+    "estimated": true
   },
   "latest_monthly": {
     "date": "2026-12",
-    "assist_total": 18596686728,
-    "drive_total": 51494335669,
-    "daily_assist": 54895295,
-    "daily_drive": 136979249,
-    "ratio": 0.40075628535530955
+    "assist_total": 18639450178,
+    "drive_total": 51601148909,
+    "daily_assist": 97658745,
+    "daily_drive": 243792489,
+    "ratio": 0.40058143464789026
   },
-  "daily_count": 216,
+  "daily_count": 218,
   "monthly_count": 9
 }
