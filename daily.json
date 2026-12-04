@@ -2182,5 +2182,15 @@
     "grab_assist_total": 18639450178,
     "grab_drive_total": 51601148909,
     "estimated": true
+  },
+  {
+    "date": "2026-12-04",
+    "assist_total": 18684210424,
+    "drive_total": 51709757039,
+    "daily_assist": 44760246,
+    "daily_drive": 108608130,
+    "ratio": 0.4121261087913032,
+    "grab_assist_total": 18684210424,
+    "grab_drive_total": 51709757039
   }
 ]
