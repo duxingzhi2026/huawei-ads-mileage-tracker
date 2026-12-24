@@ -2382,5 +2382,15 @@
     "ratio": 0.39074418421646034,
     "grab_assist_total": 19383241760,
     "grab_drive_total": 53495913429
+  },
+  {
+    "date": "2026-12-24",
+    "assist_total": 19420591883,
+    "drive_total": 53592072862,
+    "daily_assist": 37350123,
+    "daily_drive": 96159433,
+    "ratio": 0.3884187108299609,
+    "grab_assist_total": 19420591883,
+    "grab_drive_total": 53592072862
   }
 ]
