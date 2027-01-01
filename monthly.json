@@ -70,5 +70,13 @@
     "daily_assist": 1169285706,
     "daily_drive": 2954165962,
     "ratio": 0.3958090781089299
+  },
+  {
+    "date": "2027-01",
+    "assist_total": 19762870046,
+    "drive_total": 54425234641,
+    "daily_assist": 51792907,
+    "daily_drive": 113712259,
+    "ratio": 0.4554733804030751
   }
 ]
